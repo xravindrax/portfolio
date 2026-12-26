@@ -21,8 +21,6 @@ A powerful AI-powered customer support system that unifies website chat, WhatsAp
 - Deterministic tool-calling with Claude
 - Built-in CRM with optional HubSpot/GoHighLevel mirroring
 
-🔗 [View Project](https://github.com/sohaggain/ai-omnichannel-support-agent)
-
 ## 🛠 Skills
 
 <div align="center">
