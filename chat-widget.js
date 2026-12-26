@@ -81,7 +81,13 @@
             cursor: pointer;
             color: var(--meta, #6d6d6d);
             padding: 2px 6px;
+            min-width: 44px;
+            min-height: 44px;
             border-radius: 6px;
+        }
+        #ai-chat-widget :focus-visible {
+            outline: 2px solid var(--accent, #2d6a4f);
+            outline-offset: 2px;
         }
         #chat-toggle:hover {
             color: var(--ink, #111111);
@@ -107,8 +113,8 @@
         }
         .chat-msg.user {
             align-self: flex-end;
-            background: var(--accent, #2d6a4f);
-            color: #ffffff;
+            background: var(--accent, #FF4D00);
+            color: #171310;
             border-bottom-right-radius: 4px;
         }
         .chat-msg.assistant {
@@ -169,6 +175,7 @@
         #chat-input {
             flex: 1;
             min-width: 0;
+            min-height: 44px;
             padding: 9px 11px;
             border: 1px solid var(--line, #e5e5e2);
             border-radius: 8px;
@@ -183,8 +190,9 @@
         }
         #chat-send {
             background: var(--accent, #2d6a4f);
-            color: #ffffff;
+            color: #171310;
             border: none;
+            min-height: 44px;
             padding: 0 16px;
             border-radius: 8px;
             cursor: pointer;
@@ -201,6 +209,7 @@
             display: inline-flex;
             align-items: center;
             gap: 8px;
+            min-height: 44px;
             padding: 11px 18px;
             background: var(--accent, #2d6a4f);
             color: #0b1912;
@@ -214,7 +223,7 @@
             transition: transform 0.2s ease, opacity 0.2s ease;
         }
         html:not([data-theme="dark"]) #chat-launcher {
-            color: #ffffff;
+            color: #171310;
         }
         html[data-theme="dark"] .chat-msg.user,
         html[data-theme="dark"] #chat-send {
@@ -225,6 +234,13 @@
         }
         #ai-chat-widget.open #chat-launcher {
             display: none;
+        }
+        @media (prefers-reduced-motion: reduce) {
+            #ai-chat-widget *, #ai-chat-widget *::before, #ai-chat-widget *::after {
+                animation-duration: .01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: .01ms !important;
+            }
         }
         @media (max-width: 480px) {
             #ai-chat-widget {
@@ -246,11 +262,11 @@
             </div>
             <div id="chat-messages"></div>
             <form id="chat-input-row">
-                <input id="chat-input" type="text" placeholder="Ask about Ravindra's profile..." autocomplete="off" />
-                <button id="chat-send" type="submit">Send</button>
+                <input id="chat-input" type="text" placeholder="Ask about Ravindra's profile..." aria-label="Ask about Ravindra's profile" autocomplete="off" />
+                <button id="chat-send" type="submit" aria-label="Send message">Send</button>
             </form>
         </div>
-        <button id="chat-launcher" type="button" aria-label="Open AI Portfolio Assistant">
+        <button id="chat-launcher" type="button" aria-label="Open AI Portfolio Assistant" aria-expanded="false" aria-controls="ai-chat-panel">
             <span>Ask AI</span>
         </button>
     `;
@@ -575,6 +591,8 @@
 
     function setOpen(open) {
         widgetContainer.classList.toggle('open', open);
+        const launcher = document.getElementById('chat-launcher');
+        if (launcher) launcher.setAttribute('aria-expanded', String(open));
         if (open) {
             if (!welcomeShown) {
                 welcomeShown = true;
@@ -660,6 +678,12 @@
             setOpen(false);
         });
         document.getElementById('chat-input-row').addEventListener('submit', sendMessage);
+        document.addEventListener('keydown', function (e) {
+            if (e.key === 'Escape' && widgetContainer.classList.contains('open')) {
+                setOpen(false);
+                document.getElementById('chat-launcher').focus();
+            }
+        });
     }
 
     if (document.readyState === 'loading') {
