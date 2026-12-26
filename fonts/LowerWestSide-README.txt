@@ -1,0 +1,3 @@
+To learn more about the font family and its license, visit https://www.fontmirror.com/lower-westside
+
+Lower-WestSide: A gritty, urban typeface, its jagged edges and distressed forms evoke the raw energy of a city neighborhood.  Bold and slightly chaotic, it whispers stories of late nights and hidden corners.  Perfect for projects needing a rebellious, street-smart vibe, it''s a visual embodiment of edgy cool.
