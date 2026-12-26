@@ -8,11 +8,10 @@
 <script>
 (function () {
   var root = document.documentElement;
-  root.setAttribute("data-theme", "light");
-  setTimeout(function () {
-    root.setAttribute("data-theme", "dark");
-    try { localStorage.setItem("folio-theme", "dark"); } catch (e) {}
-  }, 3000);
+  var saved = null;
+  try { saved = localStorage.getItem("folio-theme"); } catch (e) {}
+  var theme = saved || (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+  root.setAttribute("data-theme", theme);
 })();
 </script>
 <link rel="icon" href="data:image/svg+xml,&lt;svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'&gt;&lt;rect width='100' height='100' rx='20' fill='%23111111'/&gt;&lt;text x='50' y='70' font-size='46' font-family='Arial' font-weight='bold' fill='white' text-anchor='middle'&gt;R.&lt;/text&gt;&lt;/svg&gt;"/>
@@ -68,13 +67,9 @@ img, video, object, embed, iframe { max-width: 100%; height: auto; display: bloc
 .nav-right { display: flex; align-items: center; gap: 16px; }
 .resume-pill { font-family: var(--mono); font-size: 13.5px; text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px; border: 1px solid var(--ink); border-radius: 999px; padding: 8px 15px; transition: background .2s, color .2s; white-space: nowrap; }
 .resume-pill:hover { background: var(--ink); color: var(--bg); }
-.dm-btn { display: inline-flex; align-items: center; justify-content: center; width: 38px; height: 38px; border: 1px solid var(--line); border-radius: 999px; background: none; color: var(--ink); cursor: pointer; transition: border-color .2s, color .2s, transform .3s; animation: dm-blink .5s linear infinite; }
+.dm-btn { display: inline-flex; align-items: center; justify-content: center; width: 38px; height: 38px; border: 1px solid var(--line); border-radius: 999px; background: none; color: var(--ink); cursor: pointer; transition: border-color .2s, color .2s, transform .3s; }
 .dm-btn svg { width: 17px; height: 17px; }
 .dm-btn:hover { border-color: var(--accent); color: var(--accent); transform: rotate(15deg); }
-@keyframes dm-blink {
-  0%, 49.9% { opacity: 1; }
-  50%, 100% { opacity: 0; }
-}
 .ics-sun { display: none; }
 [data-theme="dark"] .ics-moon { display: none; }
 [data-theme="dark"] .ics-sun { display: block; }
@@ -190,7 +185,7 @@ img, video, object, embed, iframe { max-width: 100%; height: auto; display: bloc
   0%, 100% { transform: translateY(0); }
   50% { transform: translateY(-4px); }
 }
-@media (prefers-reduced-motion: reduce) { .skill-chip, .dm-btn { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .skill-chip { animation: none; } }
 [data-theme="dark"] .skill-chip { background: var(--accent-soft); border-color: var(--accent-soft); color: #fff; }
 [data-theme="dark"] .skill-chip:hover { background: #2a4433; border-color: var(--accent); color: #fff; }
 
@@ -403,28 +398,28 @@ img, video, object, embed, iframe, canvas, svg, .pcard, .x-row, .list-row, .skil
     <div class="sect-label"><span class="num">02</span> Selected projects <span class="rule"></span></div>
     <div class="grid3">
       <div class="marquee-track">
-        <a class="pcard" href="https://github.com/psharma5001/staticsite">
+        <a class="pcard" href="https://github.com/psharma5001/staticsite" target="_blank" rel="noopener">
           <div class="pkind">Solo · 2022 · Python</div>
           <div class="ptitle">Django-based Static Site Generator</div>
           <p class="pdesc">A Python-powered generator that turns templates into a fully static site.</p>
           <div class="ptags"><span class="ptag">Python</span><span class="ptag">Django</span><span class="ptag">Web</span></div>
           <div class="pfoot">Details <span class="proj-right">PROJ -1</span></div>
         </a>
-        <a class="pcard" href="#contact">
+        <div class="pcard">
           <div class="pkind">Group project · UI</div>
           <div class="ptitle">Spotify Clone</div>
           <p class="pdesc">A music streaming web app built as a team — playlists, player and UI.</p>
           <div class="ptags"><span class="ptag">Web Dev</span><span class="ptag">UI</span><span class="ptag">Team</span></div>
-          <div class="pfoot">Details <span class="proj-right">PROJ -2</span></div>
-        </a>
-        <a class="pcard" href="#contact">
+          <div class="pfoot"><span>Details on request</span> <span class="proj-right">PROJ -2</span></div>
+        </div>
+        <div class="pcard">
           <div class="pkind">Solo project</div>
           <div class="ptitle">A Bluetooth Helmet</div>
           <p class="pdesc">A Bluetooth motorcycle helmet has a built-in or attachable wireless audio and intercom system that connects to your phone or other riders</p>
           <div class="ptags"><span class="ptag">Machine learning</span><span class="ptag">Electric</span><span class="ptag">Arduino IDE</span></div>
-          <div class="pfoot">Details <span class="proj-right">PROJ -3</span></div>
-        </a>
-        <a class="pcard" href="https://xravindrax.github.io/avdesh-websitessss">
+          <div class="pfoot"><span>Details on request</span> <span class="proj-right">PROJ -3</span></div>
+        </div>
+        <a class="pcard" href="https://xravindrax.github.io/avdesh-websitessss" target="_blank" rel="noopener">
           <div class="pkind">Solo project · UI</div>
           <div class="ptitle">A.K.<br>Industrial Coding &amp; Marking Solutions</div>
           <p class="pdesc">A website for my friend about India's Trusted Industrial Coding &amp; Marking Expert</p>
