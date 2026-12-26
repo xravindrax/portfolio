@@ -37,9 +37,9 @@ A powerful AI-powered customer support system that unifies website chat, WhatsAp
 
 ## 📫 Get in Touch
 
-- 📧 **Email:** ravindra@example.com
-- 💼 **LinkedIn:** [linkedin.com/in/ravindra](https://linkedin.com/in/ravindra)
-- 🐙 **GitHub:** [@ravindrax](https://github.com/ravindrax)
+- 📧 **Email:** ravindra.geeks@gmail.com
+- 💼 **LinkedIn:** [linkedin.com/in/ravindra](https://linkedin.com/in/xravindrax)
+- 🐙 **GitHub:** [@ravindrax](https://github.com/xravindrax)
 
 ---
 
