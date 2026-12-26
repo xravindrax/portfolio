@@ -27,6 +27,7 @@
 <style>
 @font-face { font-family: "JetBrains Mono Nerd Font"; src: url("fonts/JetBrainsMonoNerdFont-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
 @font-face { font-family: "JetBrains Mono Nerd Font"; src: url("fonts/JetBrainsMonoNerdFont-SemiBold.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap; }
+@font-face { font-family: "Heming"; src: url("fonts/HemingVariable.woff2") format("woff2"); font-weight: 300 700; font-style: normal; font-display: swap; }
 :root {
   --bg: #FFF6E9;
   --card: #FFFFFF;
@@ -114,15 +115,15 @@ img, video, object, embed, iframe { max-width: 100%; height: auto; display: bloc
 .eyebrow-row .e-tag { background: var(--ink); color: var(--bg); border: 2px solid var(--line); padding: 5px 12px; box-shadow: 3px 3px 0 var(--accent); }
 .eyebrow-row .e-loc { color: var(--accent-text); }
 .hero-top { display: flex; align-items: center; justify-content: space-between; gap: 32px; }
-.mega { margin: 0; font-family: var(--head); font-weight: 900; text-transform: uppercase; font-size: clamp(42px, 6.9vw, 98px); line-height: .92; letter-spacing: -0.02em; display: flex; flex-direction: column; min-width: 0; }
+.mega { margin: 0; font-family: "Heming", var(--head); font-weight: 700; text-transform: uppercase; font-size: clamp(42px, 6.9vw, 98px); line-height: .92; letter-spacing: -0.02em; display: flex; flex-direction: column; min-width: 0; }
 .mega .ln1, .mega .ln2 { display: block; }
 .mega .ln2 { margin-left: clamp(12px, 3.5vw, 56px); }
 .mega .dot { color: var(--accent); margin-right: 4px; }
 .mega .ml { display: inline-block; transform-origin: 50% 100%; animation: hero-morph 3.8s ease-in-out infinite; will-change: transform, font-weight; }
 @keyframes hero-morph {
-  0%, 52% { font-weight: 500; transform: scale(0.78, 1.16); }
-  68%, 84% { font-weight: 900; transform: scale(1.07, 0.95); }
-  100% { font-weight: 500; transform: scale(0.78, 1.16); }
+  0%, 52% { font-weight: 300; transform: scale(0.78, 1.16); }
+  68%, 84% { font-weight: 700; transform: scale(1.07, 0.95); }
+  100% { font-weight: 300; transform: scale(0.78, 1.16); }
 }
 @media (prefers-reduced-motion: reduce) { .mega .ml { animation-duration: 3.8s !important; animation-iteration-count: infinite !important; } }
 .face { width: clamp(150px, 16vw, 210px); aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 15%; border: 2px solid var(--line); border-radius: 0; box-shadow: 10px 10px 0 var(--accent); transform: rotate(2deg); flex-shrink: 0; margin: 0 12px 0 0; transition: transform .2s ease; }
