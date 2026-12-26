@@ -117,15 +117,15 @@ img, video, object, embed, iframe { max-width: 100%; height: auto; display: bloc
 .eyebrow-row .e-tag { background: var(--ink); color: var(--bg); border: 2px solid var(--line); padding: 5px 12px; box-shadow: 3px 3px 0 var(--accent); }
 .eyebrow-row .e-loc { color: var(--accent-text); }
 .hero-top { display: flex; align-items: center; justify-content: space-between; gap: 32px; }
-.mega { margin: 0; font-family: "Lucian", Georgia, serif; font-weight: 400; text-transform: uppercase; font-size: clamp(42px, 6.9vw, 98px); line-height: .92; letter-spacing: -0.02em; display: flex; flex-direction: column; min-width: 0; }
+.mega { margin: 0; font-family: "Lucian", Georgia, serif; font-weight: 700; text-transform: uppercase; font-size: clamp(48px, 8.2vw, 116px); line-height: .92; letter-spacing: -0.02em; display: flex; flex-direction: column; min-width: 0; }
 .mega .ln1, .mega .ln2 { display: block; }
 .mega .ln2 { margin-left: clamp(12px, 3.5vw, 56px); }
 .mega .dot { color: var(--accent); margin-right: 4px; }
 .mega .ml { display: inline-block; transform-origin: 50% 100%; animation: hero-morph 3.8s ease-in-out infinite; will-change: transform, font-weight; }
 @keyframes hero-morph {
-  0%, 52% { font-weight: 400; transform: scale(0.78, 1.16); }
-  68%, 84% { font-weight: 400; transform: scale(1.07, 0.95); }
-  100% { font-weight: 400; transform: scale(0.78, 1.16); }
+  0%, 52% { font-weight: 700; transform: scale(0.78, 1.16); }
+  68%, 84% { font-weight: 700; transform: scale(1.07, 0.95); }
+  100% { font-weight: 700; transform: scale(0.78, 1.16); }
 }
 @media (prefers-reduced-motion: reduce) { .mega .ml { animation-duration: 3.8s !important; animation-iteration-count: infinite !important; } }
 .face { width: clamp(150px, 16vw, 210px); aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 15%; border: 2px solid var(--line); border-radius: 0; box-shadow: 10px 10px 0 var(--accent); transform: rotate(2deg); flex-shrink: 0; margin: 0 12px 0 0; transition: transform .2s ease; }
@@ -288,7 +288,7 @@ img, video, object, embed, iframe, canvas, svg, .pcard, .x-row, .list-row, .skil
   .hero { padding: 30px 0 56px; }
   .eyebrow-row { flex-direction: column; align-items: flex-start; gap: 10px; margin-bottom: 24px; font-size: 12px; }
   .hero-top { gap: 16px; }
-  .mega { font-size: clamp(30px, 8vw, 54px); }
+  .mega { font-size: clamp(34px, 9.5vw, 64px); }
   .mega .ln2 { margin-left: 10px; }
   .face { width: clamp(110px, 26vw, 150px); margin: 0 10px 0 0; box-shadow: 7px 7px 0 var(--accent); }
   .hero-foot { grid-template-columns: 1fr; gap: 26px; margin-top: 34px; }
@@ -313,7 +313,7 @@ img, video, object, embed, iframe, canvas, svg, .pcard, .x-row, .list-row, .skil
   .hero { padding: 24px 0 48px; }
   .eyebrow-row { margin-bottom: 20px; gap: 8px; }
   .hero-top { gap: 14px; }
-  .mega { font-size: clamp(26px, 7.4vw, 44px); }
+  .mega { font-size: clamp(30px, 8.8vw, 54px); }
   .mega .ln2 { margin-left: 8px; }
   .face { width: clamp(96px, 28vw, 128px); margin: 0 8px 0 0; box-shadow: 6px 6px 0 var(--accent); }
   .lead { font-size: 15.5px; line-height: 1.55; max-width: none; margin: 0; }
@@ -334,7 +334,7 @@ img, video, object, embed, iframe, canvas, svg, .pcard, .x-row, .list-row, .skil
   .wrap { padding: 0 14px; }
   .brand { font-size: 13px; gap: 4px; }
   .hero-top { gap: 12px; }
-  .mega { font-size: clamp(24px, 7vw, 36px); }
+  .mega { font-size: clamp(27px, 8.4vw, 44px); }
   .mega .ln2 { margin-left: 6px; }
   .face { width: clamp(84px, 26vw, 108px); margin: 0 6px 0 0; box-shadow: 5px 5px 0 var(--accent); }
   .lead { font-size: 15px; line-height: 1.5; max-width: none; margin: 0; }
