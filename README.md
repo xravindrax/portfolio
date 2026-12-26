@@ -43,11 +43,4 @@ A powerful AI-powered customer support system that unifies website chat, WhatsAp
 
 ---
 
-## 🎉 AI Assistant Chat
-
-Click the chat bubble in the bottom-right corner to test my AI assistant! It can answer questions about my projects, skills, and experience.
-
----
-
-*Made with ❤️ by Ravindra*
-*Powered by Claude AI*
+*Made by Ravindra*
