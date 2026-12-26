@@ -210,12 +210,12 @@ img, video, object, embed, iframe { max-width: 100%; height: auto; display: bloc
 [data-theme="dark"] .contact-row .loc { color: #4ade80; }
 
 /* -------- footer -------- */
-.site-foot { padding: 26px 0 44px; }
-.foot { position: relative; display: flex; justify-content: center; align-items: center; gap: 26px; font-family: var(--mono); font-size: 15px; color: var(--meta); }
+.site-foot { padding: 26px 0 76px; }
+.foot { position: relative; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 14px; font-family: var(--mono); font-size: 15px; color: var(--meta); }
 .foot-links { display: flex; gap: 20px; }
 .foot a { text-decoration: none; color: var(--red); transition: color .2s; }
 .foot a:hover { color: var(--red-dark); }
-.foot-copyright { position: absolute; right: 0; font-size: 11px; color: var(--meta); white-space: nowrap; margin-left: 0; }
+.foot-copyright { position: static; align-self: flex-end; text-align: right; font-size: 11px; color: var(--meta); white-space: nowrap; margin-left: 0; }
 
 /* -------- responsive -------- */
 html, body { overflow-x: hidden; }
