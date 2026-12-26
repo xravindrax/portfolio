@@ -26,7 +26,7 @@
             bottom: 20px;
             right: 20px;
             z-index: 99999;
-            font-family: "Inter", "Helvetica Neue", Arial, sans-serif;
+            font-family: "Space Grotesk", "Helvetica Neue", Arial, sans-serif;
             display: flex;
             flex-direction: column;
             align-items: flex-end;
