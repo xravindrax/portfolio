@@ -1,0 +1,3 @@
+Sector Zero Demo - demo font.
+license: This demo font is free for personal use only. For commercial use, buy the full version and license at https://hipfonts.com/
+Source file: sector-zero-demo.regular.ttf (user-provided)

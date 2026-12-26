@@ -28,6 +28,7 @@
 @font-face { font-family: "JetBrains Mono Nerd Font"; src: url("fonts/JetBrainsMonoNerdFont-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
 @font-face { font-family: "JetBrains Mono Nerd Font"; src: url("fonts/JetBrainsMonoNerdFont-SemiBold.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap; }
 @font-face { font-family: "Lower WestSide"; src: url("fonts/LowerWestSide.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Sector Zero Demo"; src: url("fonts/SectorZeroDemo.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
 :root {
   --bg: #FFF6E9;
   --card: #FFFFFF;
@@ -93,7 +94,7 @@ img, video, object, embed, iframe { max-width: 100%; height: auto; display: bloc
 /* -------- nav -------- */
 .topnav { position: fixed; top: 0; left: 0; width: 100%; z-index: 1000; background: var(--bg); border-bottom: 2px solid var(--line); }
 .topnav-in { display: flex; align-items: center; justify-content: space-between; height: 62px; gap: 16px; flex-wrap: nowrap; overflow: hidden; }
-.brand { font-family: var(--head); font-weight: 900; text-transform: uppercase; letter-spacing: -0.01em; text-decoration: none; display: inline-flex; align-items: baseline; gap: 8px; white-space: nowrap; font-size: 17px; }
+.brand { font-family: "Sector Zero Demo", var(--head); font-weight: 400; text-transform: uppercase; letter-spacing: 0.02em; text-decoration: none; display: inline-flex; align-items: baseline; gap: 8px; white-space: nowrap; font-size: 19px; }
 .brand .sub { font-family: var(--mono); font-weight: 500; font-size: 11px; color: var(--accent-text); letter-spacing: .14em; text-transform: uppercase; }
 .nav-links { display: flex; gap: 22px; align-items: center; }
 .nav-links a { font-family: var(--mono); font-size: 12.5px; font-weight: 600; text-transform: uppercase; letter-spacing: .1em; text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 2px; color: var(--ink); transition: color .15s; }
