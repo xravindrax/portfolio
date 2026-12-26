@@ -113,8 +113,8 @@
         }
         .chat-msg.user {
             align-self: flex-end;
-            background: var(--accent, #FF4D00);
-            color: #171310;
+            background: var(--accent, #D92323);
+            color: var(--on-accent, #FFFFFF);
             border-bottom-right-radius: 4px;
         }
         .chat-msg.assistant {
@@ -190,7 +190,7 @@
         }
         #chat-send {
             background: var(--accent, #2d6a4f);
-            color: #171310;
+            color: var(--on-accent, #FFFFFF);
             border: none;
             min-height: 44px;
             padding: 0 16px;
@@ -223,7 +223,7 @@
             transition: transform 0.2s ease, opacity 0.2s ease;
         }
         html:not([data-theme="dark"]) #chat-launcher {
-            color: #171310;
+            color: var(--on-accent, #FFFFFF);
         }
         html[data-theme="dark"] .chat-msg.user,
         html[data-theme="dark"] #chat-send {
