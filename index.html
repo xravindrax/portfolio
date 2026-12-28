@@ -23,12 +23,8 @@
 <link rel="icon" href="data:image/svg+xml,&lt;svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'&gt;&lt;rect width='100' height='100' rx='20' fill='%23171310'/&gt;&lt;text x='50' y='70' font-size='46' font-family='Arial' font-weight='bold' fill='white' text-anchor='middle'&gt;R.&lt;/text&gt;&lt;/svg&gt;"/>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400..900&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400..800&display=swap" rel="stylesheet"/>
 <style>
-@font-face { font-family: "JetBrains Mono Nerd Font"; src: url("fonts/JetBrainsMonoNerdFont-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "JetBrains Mono Nerd Font"; src: url("fonts/JetBrainsMonoNerdFont-SemiBold.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap; }
-@font-face { font-family: "Archia"; src: url("fonts/Archia-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "Sector Zero Demo"; src: url("fonts/SectorZeroDemo.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
 :root {
   --bg: #FFF6E9;
   --card: #FFFFFF;
@@ -46,10 +42,10 @@
   --red-dark: #7F1D1D;
   --inv-meta: #D8CDBB;
   --inv-accent: #FF9A8A;
-  --mono: "JetBrains Mono Nerd Font", "IBM Plex Mono", ui-monospace, "SF Mono", monospace;
+  --mono: "Manrope", sans-serif;
   --fs-body: 16px; --fs-lead: 18px; --fs-title: 24px; --fs-sm: 15px; --fs-meta: 13px; --fs-xs: 12px;
-  --head: "Poppins", sans-serif;
-  --body: "Poppins", sans-serif;
+  --head: "Manrope", sans-serif;
+  --body: "Manrope", sans-serif;
 }
 [data-theme="dark"] {
   --bg: #171310;
@@ -95,7 +91,7 @@ img, video, object, embed, iframe { max-width: 100%; height: auto; display: bloc
 /* -------- nav -------- */
 .topnav { position: fixed; top: 0; left: 0; width: 100%; z-index: 1000; background: var(--bg); border-bottom: 2px solid var(--line); }
 .topnav-in { display: flex; align-items: center; justify-content: space-between; height: 62px; gap: 16px; flex-wrap: nowrap; overflow: hidden; }
-.brand { font-family: "Sector Zero Demo", var(--head); font-weight: 400; text-transform: uppercase; letter-spacing: 0.02em; text-decoration: none; display: inline-flex; align-items: baseline; gap: 8px; white-space: nowrap; font-size: 19px; }
+.brand { font-family: "Manrope", sans-serif; font-weight: 800; text-transform: uppercase; letter-spacing: 0.02em; text-decoration: none; display: inline-flex; align-items: baseline; gap: 8px; white-space: nowrap; font-size: 19px; }
 .brand .sub { font-family: var(--mono); font-weight: 500; font-size: var(--fs-xs); color: var(--accent-text); letter-spacing: .14em; text-transform: uppercase; }
 .nav-links { display: flex; gap: 22px; align-items: center; }
 .nav-links a { font-family: var(--mono); font-size: var(--fs-meta); font-weight: 600; text-transform: uppercase; letter-spacing: .1em; text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 2px; color: var(--ink); transition: color .15s; }
@@ -119,7 +115,7 @@ img, video, object, embed, iframe { max-width: 100%; height: auto; display: bloc
 .eyebrow-row .e-tag { background: var(--ink); color: var(--bg); border: 2px solid var(--line); padding: 5px 12px; box-shadow: 3px 3px 0 var(--accent); }
 .eyebrow-row .e-loc { color: var(--accent-text); }
 .hero-top { display: flex; align-items: center; justify-content: space-between; gap: 32px; }
-.mega { margin: 0; font-family: "Archia", "Poppins", sans-serif; font-weight: 700; text-transform: uppercase; font-size: clamp(48px, 8.2vw, 116px); line-height: .92; letter-spacing: -0.02em; display: flex; flex-direction: column; gap: clamp(10px, 1.6vw, 24px); min-width: 0; }
+.mega { margin: 0; font-family: "Manrope", sans-serif; font-weight: 700; text-transform: uppercase; font-size: clamp(48px, 8.2vw, 116px); line-height: .92; letter-spacing: -0.02em; display: flex; flex-direction: column; gap: clamp(10px, 1.6vw, 24px); min-width: 0; }
 .mega .ln1, .mega .ln2 { display: block; white-space: nowrap; }
 .mega .ln2 { margin-left: clamp(12px, 3.5vw, 56px); }
 .mega .dot { color: var(--accent); margin-right: 4px; }
@@ -372,7 +368,7 @@ img, video, object, embed, iframe, canvas, svg, .pcard, .x-row, .list-row, .skil
         <svg aria-hidden="true" focusable="false" class="ics-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
         <svg aria-hidden="true" focusable="false" class="ics-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
       </button>
-      <a class="resume-pill" href="resume.pdf" target="_blank" rel="noopener"><span aria-hidden="true">&#xf07c;</span> resume.pdf ↗</a>
+      <a class="resume-pill" href="resume.pdf" target="_blank" rel="noopener">resume.pdf ↗</a>
       <button class="menu-btn" id="menuBtn" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
         <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
       </button>
@@ -381,7 +377,7 @@ img, video, object, embed, iframe, canvas, svg, .pcard, .x-row, .list-row, .skil
 </nav>
 <header class="hero" id="top">
   <div class="wrap reveal">
-    <div class="eyebrow-row"><span class="e-tag">Portfolio — earnestness</span><span class="e-loc"><span aria-hidden="true">&#xf041;</span> Noida, Lucknow India</span></div>
+    <div class="eyebrow-row"><span class="e-tag">Portfolio — earnestness</span><span class="e-loc">Noida, Lucknow India</span></div>
     <div class="hero-top">
       <h1 class="mega">
         <span class="ln1">Ravindra<span class="dot">.</span></span>
@@ -683,6 +679,6 @@ function copyEmail(email, btn) {
   chips.forEach(function (chip) { list.appendChild(chip); });
 })();
 </script>
-<script src="chat-widget.js?v=7" defer></script>
+<script src="chat-widget.js?v=8" defer></script>
 </body>
 </html>
