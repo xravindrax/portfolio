@@ -59,7 +59,7 @@
         }
         #chat-header h3 {
             margin: 0;
-            font-size: 14.5px;
+            font-size: 15px;
             font-weight: 600;
             color: var(--ink, #111111);
             display: flex;
@@ -106,7 +106,7 @@
             max-width: 84%;
             padding: 9px 12px;
             border-radius: 12px;
-            font-size: 13.5px;
+            font-size: 14px;
             line-height: 1.48;
             word-wrap: break-word;
             white-space: pre-wrap;
@@ -126,7 +126,7 @@
         }
         .chat-msg .chat-sender {
             display: block;
-            font-size: 11px;
+            font-size: 12px;
             font-weight: 600;
             letter-spacing: 0.04em;
             text-transform: uppercase;
@@ -136,7 +136,7 @@
         .chat-msg .chat-sources {
             display: block;
             margin-top: 6px;
-            font-size: 11.5px;
+            font-size: 12px;
             color: var(--meta, #6d6d6d);
         }
         .chat-msg.typing {
@@ -181,7 +181,7 @@
             border-radius: 8px;
             background: var(--bg, #ffffff);
             color: var(--ink, #111111);
-            font-size: 13.5px;
+            font-size: 14px;
             font-family: inherit;
             outline: none;
         }
@@ -196,7 +196,7 @@
             padding: 0 16px;
             border-radius: 8px;
             cursor: pointer;
-            font-size: 13.5px;
+            font-size: 14px;
             font-weight: 600;
             transition: opacity 0.2s;
             flex-shrink: 0;
@@ -216,7 +216,7 @@
             border: none;
             border-radius: 999px;
             font-family: inherit;
-            font-size: 14px;
+            font-size: 15px;
             font-weight: 600;
             cursor: pointer;
             box-shadow: 0 8px 24px rgba(0, 0, 0, 0.22);
